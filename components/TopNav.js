@@ -31,7 +31,7 @@ export default function TopNav() {
               Dashboard
             </Link>
             <Link href="/profiles" className="text-slate-300 hover:text-slate-100 transition-colors">
-              Profiles
+              Players
             </Link>
             <Link href="/teams" className="text-slate-300 hover:text-slate-100 transition-colors">
               Teams

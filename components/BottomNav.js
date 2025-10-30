@@ -19,7 +19,7 @@ export default function BottomNav() {
       ),
     },
     {
-      name: "Profiles",
+      name: "Players",
       href: "/profiles",
       icon: (
         <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -49,7 +49,7 @@ export default function BottomNav() {
 
   const crudActions = [
     {
-      name: "Create Profile",
+      name: "Create Player",
       href: "/profiles",
       icon: (
         <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -104,7 +104,7 @@ export default function BottomNav() {
             <div className="flex justify-center mb-4">
               <div className="w-12 h-1 bg-slate-600 rounded-full"></div>
             </div>
-            
+
             {/* Header */}
             <div className="flex items-center justify-between mb-6">
               <h3 className="text-xl font-bold text-slate-100">Quick Actions</h3>
@@ -117,7 +117,7 @@ export default function BottomNav() {
                 </svg>
               </button>
             </div>
-            
+
             {/* Actions Grid */}
             <div className="grid grid-cols-2 gap-4">
               {crudActions.map((action) => (
